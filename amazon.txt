@@ -1,0 +1,33 @@
+akshayaakkugari@Akshayas-MacBook-Pro triaa % ./run 8080                    
+15 March 22:11:55  - >>> CONNECT www.google.com:443
+15 March 22:11:56  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 22:12:00  - >>> CONNECT www.amazon.com:443
+15 March 22:12:00  - >>> CONNECT incoming.telemetry.mozilla.org:443
+15 March 22:12:00  - >>> CONNECT m.media-amazon.com:443
+15 March 22:12:01  - >>> CONNECT m.media-amazon.com:443
+15 March 22:12:01  - >>> CONNECT fls-na.amazon.com:443
+15 March 22:12:01  - >>> CONNECT unagi.amazon.com:443
+15 March 22:12:01  - >>> CONNECT s.amazon-adsystem.com:443
+15 March 22:12:01  - >>> CONNECT usersync.samplicio.us:443
+15 March 22:12:01  - >>> CONNECT ads.samba.tv:443
+15 March 22:12:02  - >>> CONNECT unagi-na.amazon.com:443
+15 March 22:12:03  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 22:12:03  - >>> CONNECT unagi.amazon.com:443
+15 March 22:12:04  - >>> CONNECT unagi.amazon.com:443
+15 March 22:12:08  - >>> CONNECT prod-images.merino.prod.webservices.mozgcp.net:443
+15 March 22:12:12  - >>> CONNECT merino.services.mozilla.com:443
+15 March 22:12:12  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 22:12:20  - >>> CONNECT ads-img.mozilla.org:443
+15 March 22:12:29  - >>> CONNECT push.services.mozilla.com:443
+15 March 22:12:29  - >>> CONNECT push.services.mozilla.com:443
+15 March 22:13:01  - >>> CONNECT unagi.amazon.com:443
+15 March 22:13:01  - >>> CONNECT unagi.amazon.com:443
+15 March 22:13:28  - >>> CONNECT aax-us-east-retail-direct.amazon.com:443
+15 March 22:13:29  - >>> CONNECT pagead2.googlesyndication.com:443
+15 March 22:13:33  - >>> CONNECT unagi.amazon.com:443
+15 March 22:13:42  - >>> CONNECT unagi-na.amazon.com:443
+^CShutting down...
+akshayaakkugari@Akshayas-MacBook-Pro triaa % 
+
+
+

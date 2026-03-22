@@ -1,0 +1,27 @@
+akshayaakkugari@Akshayas-MacBook-Pro triaa % ./run 8080                    
+15 March 21:44:56  - >>> GET http://detectportal.firefox.com/canonical.html
+15 March 21:44:56  - >>> CONNECT mozilla.cloudflare-dns.com:443
+15 March 21:44:56  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 21:44:57  - >>> CONNECT push.services.mozilla.com:443
+15 March 21:44:57  - >>> CONNECT aus5.mozilla.org:443
+15 March 21:44:57  - >>> CONNECT incoming.telemetry.mozilla.org:443
+15 March 21:44:57  - >>> GET http://detectportal.firefox.com/success.txt?ipv4
+15 March 21:44:57  - >>> GET http://detectportal.firefox.com/success.txt?ipv6
+15 March 21:44:57  - >>> CONNECT push.services.mozilla.com:443
+15 March 21:44:57  - >>> CONNECT www.google.com:443
+15 March 21:44:58  - >>> CONNECT www.google.com:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:44:58  - >>> CONNECT csp.withgoogle.com:443
+15 March 21:44:58  - >>> CONNECT ogads-pa.clients6.google.com:443
+15 March 21:44:58  - >>> CONNECT ogads-pa.clients6.google.com:443
+15 March 21:44:59  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 21:44:59  - >>> CONNECT play.google.com:443
+15 March 21:44:59  - >>> CONNECT play.google.com:443
+15 March 21:45:02  - >>> CONNECT push.services.mozilla.com:443
+^CShutting down...
+akshayaakkugari@Akshayas-MacBook-Pro triaa % 

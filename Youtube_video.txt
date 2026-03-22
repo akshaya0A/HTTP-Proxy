@@ -1,0 +1,35 @@
+akshayaakkugari@Akshayas-MacBook-Pro triaa % ./run 8080                    
+15 March 21:47:19  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 21:47:20  - >>> GET http://detectportal.firefox.com/success.txt?ipv4
+15 March 21:47:20  - >>> GET http://detectportal.firefox.com/success.txt?ipv6
+15 March 21:47:20  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 21:47:20  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:47:20  - >>> CONNECT incoming.telemetry.mozilla.org:443
+15 March 21:47:21  - >>> CONNECT www.youtube.com:443
+15 March 21:47:21  - >>> CONNECT i.ytimg.com:443
+15 March 21:47:21  - >>> CONNECT fonts.googleapis.com:443
+15 March 21:47:21  - >>> CONNECT rr4---sn-bvvbaxivnuxqjvhj5nu-nx5k.googlevideo.com:443
+15 March 21:47:21  - >>> CONNECT rr1---sn-nx57ynsk.c.youtube.com:443
+15 March 21:47:21  - >>> CONNECT rr5---sn-nx57ynsr.googlevideo.com:443
+15 March 21:47:21  - >>> CONNECT rr4---sn-bvvbaxivnuxqjvhj5nu-nx5k.googlevideo.com:443
+15 March 21:47:21  - >>> CONNECT rr1---sn-nx57ynsk.c.youtube.com:443
+15 March 21:47:21  - >>> CONNECT rr5---sn-nx57ynsr.googlevideo.com:443
+15 March 21:47:21  - >>> CONNECT fonts.gstatic.com:443
+15 March 21:47:22  - >>> CONNECT rr9---sn-bvvbaxivnuxqjvhj5nu-nx56.googlevideo.com:443
+15 March 21:47:22  - >>> CONNECT accounts.google.com:443
+15 March 21:47:22  - >>> CONNECT www.google.com:443
+15 March 21:47:22  - >>> CONNECT www.gstatic.com:443
+15 March 21:47:23  - >>> CONNECT googleads.g.doubleclick.net:443
+15 March 21:47:23  - >>> CONNECT static.doubleclick.net:443
+15 March 21:47:23  - >>> CONNECT www.gstatic.com:443
+15 March 21:47:23  - >>> CONNECT yt3.ggpht.com:443
+15 March 21:47:24  - >>> CONNECT rr9---sn-bvvbaxivnuxqjvhj5nu-nx56.googlevideo.com:443
+15 March 21:47:24  - >>> CONNECT tpc.googlesyndication.com:443
+15 March 21:47:24  - >>> CONNECT rr10---sn-bvvbaxivnuxqjvhj5nu-nx5z.googlevideo.com:443
+15 March 21:47:24  - >>> CONNECT googleads.g.doubleclick.net:443
+15 March 21:47:24  - >>> CONNECT pagead2.googlesyndication.com:443
+15 March 21:47:25  - >>> CONNECT ad.doubleclick.net:443
+15 March 21:47:25  - >>> CONNECT ade.googlesyndication.com:443
+15 March 21:47:25  - >>> CONNECT youtube.com:443
+15 March 21:47:32  - >>> CONNECT r7---sn-bvvbaxivnuxqjvhj5nu-nx5l.googlevideo.com:443
+^CShutting down...

@@ -1,0 +1,15 @@
+akshayaakkugari@Akshayas-MacBook-Pro triaa % ./run 8080                    
+15 March 21:45:42  - >>> GET http://detectportal.firefox.com/success.txt?ipv4
+15 March 21:45:42  - >>> GET http://detectportal.firefox.com/success.txt?ipv6
+15 March 21:45:42  - >>> CONNECT firefox-settings-attachments.cdn.mozilla.net:443
+15 March 21:45:42  - >>> CONNECT firefox-settings-attachments.cdn.mozilla.net:443
+15 March 21:45:42  - >>> CONNECT firefox-settings-attachments.cdn.mozilla.net:443
+15 March 21:45:42  - >>> CONNECT firefox-settings-attachments.cdn.mozilla.net:443
+15 March 21:45:42  - >>> CONNECT mozilla-ohttp.fastly-edge.com:443
+15 March 21:45:42  - >>> CONNECT img-getpocket.cdn.mozilla.net:443
+15 March 21:45:42  - >>> CONNECT prod-images.merino.prod.webservices.mozgcp.net:443
+15 March 21:45:43  - >>> CONNECT www.reddit.com:443
+15 March 21:45:44  - >>> CONNECT push.services.mozilla.com:443
+15 March 21:45:44  - >>> CONNECT push.services.mozilla.com:443
+^CShutting down...
+akshayaakkugari@Akshayas-MacBook-Pro triaa % 
